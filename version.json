@@ -1,0 +1,27 @@
+{
+  "appVersion": "1.00",
+  "appMessage": "",
+  "noteUrl": "https://note.com/dandy_llama2312",
+  "dataVersion": "2026-11-26",
+  "dataFile": "data.json",
+  "dataCount": 264,
+  "dataSha256": "777e3807a5b8c58adce67a58055cb7e282e80000fa084759dde6b545fdd5f2d8",
+  "payloadFile": "payload.html",
+  "payloadSha256": "3dd5caa5f7461716c75ebe1eb35219fdaf685a5bc4d52bd7a25552c2f7cc285b",
+  "payloadSize": 1071278,
+  "minShellVersion": "1",
+  "history": [
+    {
+      "date": "2026-12-03",
+      "kind": "app",
+      "version": "1.00",
+      "note": "初版公開（シェル＋ペイロード方式。プログラムの更新はアプリの中で行えます）"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "data",
+      "version": "2026-11-26",
+      "note": "初版データ（アプリ内蔵データと同一内容：成分264件・詳細文71件・用量データ18件）"
+    }
+  ]
+}
