@@ -1,28 +1,16 @@
 {
-  "appVersion": "1.01",
-  "appMessage": "テスト更新（動作確認用）",
+  "appVersion": "1.00",
+  "appMessage": "",
   "noteUrl": "https://note.com/dandy_llama2312",
-  "dataVersion": "2026-12-03",
+  "dataVersion": "2026-11-26",
   "dataFile": "data.json",
   "dataCount": 264,
-  "dataSha256": "9ed5d57625f4f0eb4de023164a5542df2453480190466d4c3290c6dc7a1cc7b5",
+  "dataSha256": "777e3807a5b8c58adce67a58055cb7e282e80000fa084759dde6b545fdd5f2d8",
   "payloadFile": "payload.html",
-  "payloadSha256": "147b31067ac00ddf8f12e51bd0c87d8e541cfe77e16fe12069f0e82928144002",
+  "payloadSha256": "3dd5caa5f7461716c75ebe1eb35219fdaf685a5bc4d52bd7a25552c2f7cc285b",
   "payloadSize": 1071278,
   "minShellVersion": "1",
   "history": [
-    {
-      "date": "2026-12-03",
-      "kind": "app",
-      "version": "1.01",
-      "note": "テスト更新（動作確認用：版表示のみ変更）"
-    },
-    {
-      "date": "2026-12-03",
-      "kind": "data",
-      "version": "2026-12-03",
-      "note": "テスト更新（動作確認用：内容は初版データと同一）"
-    },
     {
       "date": "2026-12-03",
       "kind": "app",
